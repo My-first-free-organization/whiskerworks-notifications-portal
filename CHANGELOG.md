@@ -1,4 +1,4 @@
 # Changelog
 
-## 0.4.0
-- notifications improvements batch 3
+## Sprint 193
+- notifications-portal: maintenance and dependency updates (2026-12-19 08:20)
